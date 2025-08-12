@@ -27,7 +27,7 @@ Installation
 Clone the repository:
 
 
-git clone <repository_url>
+git clone <[repository_url](https://github.com/poonamdxt06/binance-trading-bot)>
 cd binance-trading-bot
 Create a virtual environment and activate it:
 
