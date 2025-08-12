@@ -1,56 +1,63 @@
-Binance Futures Precision Trading Bot
+# Binance Futures Precision Trading Bot
 
-A Python-based precision-safe trading bot for Binance Futures Testnet and Live environments.
+A Python-based precision-safe trading bot for Binance Futures Testnet and Live environments.  
 It automatically adjusts order quantities and prices according to symbol-specific step sizes and tick sizes, supports multiple order types, and allows setting leverage and margin types.
 
-Features
-Auto-adjust quantity and price based on Binance Futures symbol filters
+---
 
-Supports order types: MARKET, LIMIT, STOP_MARKET, STOP (stop-limit)
+## Features
 
-Set leverage and margin type (ISOLATED/CROSSED)
+- Auto-adjust quantity and price based on Binance Futures symbol filters  
+- Supports order types: `MARKET`, `LIMIT`, `STOP_MARKET`, `STOP` (stop-limit)  
+- Set leverage and margin type (`ISOLATED`/`CROSSED`)  
+- Works with Binance Futures Testnet and Live accounts  
+- Detailed logging for order activities and errors  
+- CLI-based interaction for quick manual trading  
 
-Works with Binance Futures Testnet and Live accounts
+---
 
-Detailed logging for order activities and errors
+## Requirements
 
-CLI-based interaction for quick manual trading
+- Python 3.8 or higher  
+- `python-binance` library  
+- `python-dotenv` for environment variable management  
 
-Requirements
-Python 3.8 or higher
+---
 
-python-binance library
+## Installation
 
-python-dotenv for environment variable management
+1. Clone the repository:
 
-Installation
-Clone the repository:
+   ```bash
+   git clone <repository_url>
+   cd binance-trading-bot
+
 
 
 git clone <[repository_url](https://github.com/poonamdxt06/binance-trading-bot)>
 cd binance-trading-bot
+
+
 Create a virtual environment and activate it:
-
-
 python -m venv my-env
 # Windows
 my-env\Scripts\activate
 # Linux/macOS
 source my-env/bin/activate
+
+
 Install dependencies:
-
-
 pip install -r requirements.txt
+
+
 Create a .env file in the project root and add your API credentials:
-
-
 API_KEY=your_binance_api_key
 API_SECRET=your_binance_api_secret
 TESTNET=True
+
+
 Usage
 Run the bot:
-
-
 python bot.py run
 Follow the CLI prompts:
 
@@ -83,4 +90,7 @@ This bot is for educational and experimental purposes only. Trading cryptocurren
 
 License
 MIT License
+
+---
+
 
