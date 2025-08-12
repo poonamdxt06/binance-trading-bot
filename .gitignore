@@ -1,0 +1,11 @@
+.env 
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore logs
+logs.txt
+trading.log
+
+# Ignore env files (already done)
+.env
