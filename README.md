@@ -26,16 +26,12 @@ python-dotenv for environment variable management
 Installation
 Clone the repository:
 
-bash
-Copy
-Edit
+
 git clone <repository_url>
 cd binance-trading-bot
 Create a virtual environment and activate it:
 
-bash
-Copy
-Edit
+
 python -m venv my-env
 # Windows
 my-env\Scripts\activate
@@ -43,24 +39,18 @@ my-env\Scripts\activate
 source my-env/bin/activate
 Install dependencies:
 
-bash
-Copy
-Edit
+
 pip install -r requirements.txt
 Create a .env file in the project root and add your API credentials:
 
-ini
-Copy
-Edit
+
 API_KEY=your_binance_api_key
 API_SECRET=your_binance_api_secret
 TESTNET=True
 Usage
 Run the bot:
 
-bash
-Copy
-Edit
+
 python bot.py run
 Follow the CLI prompts:
 
