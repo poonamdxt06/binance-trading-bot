@@ -54,7 +54,7 @@ Run the bot:
 python bot.py run
 Follow the CLI prompts:
 
-Enter symbol (e.g., BTCUSDT)
+Enter symbol ( CYBERUSDT)
 
 Set leverage (default 20)
 
